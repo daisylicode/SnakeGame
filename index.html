@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>贪吃蛇游戏</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🐍 贪吃蛇游戏</h1>
+            <div class="score-board">
+                <div class="score">
+                    <span>得分: </span>
+                    <span id="score">0</span>
+                </div>
+                <div class="high-score">
+                    <span>最高分: </span>
+                    <span id="high-score">0</span>
+                </div>
+            </div>
+        </header>
+        
+        <main>
+            <div class="game-container">
+                <canvas id="gameCanvas" width="400" height="400"></canvas>
+                <div class="game-over" id="gameOver">
+                    <h2>游戏结束!</h2>
+                    <p>你的得分: <span id="finalScore">0</span></p>
+                    <button id="restartBtn">重新开始</button>
+                </div>
+            </div>
+            
+            <div class="controls">
+                <div class="control-buttons">
+                    <button id="startBtn">开始游戏</button>
+                    <button id="pauseBtn">暂停</button>
+                    <button id="resetBtn">重置</button>
+                </div>
+                
+                <div class="instructions">
+                    <h3>游戏说明</h3>
+                    <ul>
+                        <li>使用方向键控制蛇的移动</li>
+                        <li>吃到红色食物可以增长身体和得分</li>
+                        <li>避免撞到墙壁或自己的身体</li>
+                        <li>按空格键暂停/继续游戏</li>
+                    </ul>
+                </div>
+                
+                <div class="difficulty">
+                    <h3>难度选择</h3>
+                    <select id="difficultySelect">
+                        <option value="easy">简单 (慢速)</option>
+                        <option value="medium" selected>中等 (中速)</option>
+                        <option value="hard">困难 (快速)</option>
+                    </select>
+                </div>
+            </div>
+        </main>
+        
+        <footer>
+            <p>使用方向键或WASD控制蛇的移动 | 按空格键暂停游戏</p>
+        </footer>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
